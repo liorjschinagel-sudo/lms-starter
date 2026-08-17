@@ -1,0 +1,7 @@
+# dependencies (only needed for the optional Postgres import path)
+node_modules/
+package-lock.json
+
+# local environment
+.env
+.DS_Store

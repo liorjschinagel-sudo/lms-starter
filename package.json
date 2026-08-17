@@ -1,0 +1,16 @@
+{
+  "name": "lms-starter",
+  "version": "0.1.0",
+  "description": "Blueprint and working seed code for a git-native LMS: markdown courses, an import gate, a self-certifying schema, and a product drift sync.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Lior Schinagel",
+  "private": true,
+  "scripts": {
+    "preflight": "node scripts/import.mjs --dry-run",
+    "drift": "node scripts/drift-sync.mjs"
+  },
+  "optionalDependencies": {
+    "pg": "^8"
+  }
+}

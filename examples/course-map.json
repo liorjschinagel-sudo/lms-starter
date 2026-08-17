@@ -1,0 +1,20 @@
+{
+  "note": "Maps product repo paths to the training that teaches them. A rule matches when a changed path starts with one of its prefixes. Courses are named by slug, modules by title.",
+  "rules": [
+    {
+      "paths": ["src/triage/"],
+      "course": "ticket-triage-basics",
+      "modules": ["Reading the Queue", "Escalation Rules"]
+    },
+    {
+      "paths": ["src/billing/"],
+      "course": "ticket-triage-basics",
+      "modules": ["Refunds and Credits"]
+    },
+    {
+      "paths": ["src/notifications/", "templates/email/"],
+      "course": "customer-updates",
+      "modules": ["Status Emails"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "repo": "acme-desk",
+  "range": "v2.3.0..v2.4.0",
+  "note": "Example of what CI produces from: git diff --name-only v2.3.0..v2.4.0. The repo and paths are fictional.",
+  "changed": [
+    "src/triage/queue_rules.ts",
+    "src/billing/refund_flow.ts",
+    "src/billing/credit_limits.ts",
+    "src/internal/telemetry.ts",
+    "docs/changelog.md"
+  ]
+}

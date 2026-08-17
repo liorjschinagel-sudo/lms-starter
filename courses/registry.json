@@ -1,0 +1,7 @@
+{
+  "note": "Every course title must appear here before the import gate accepts it. A new title is added to this file deliberately, in the same commit as the course, so a typo in a title cannot silently create a second course.",
+  "courses": [
+    { "slug": "ticket-triage-basics", "title": "Ticket Triage Basics" },
+    { "slug": "customer-updates", "title": "Customer Updates" }
+  ]
+}
